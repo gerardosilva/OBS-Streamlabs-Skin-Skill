@@ -1,0 +1,57 @@
+:root {
+  --surface: rgba(11, 16, 32, 0.8);
+  --line: rgba(255, 255, 255, 0.08);
+  --primary: #5ce1e6;
+  --text: #f5f7ff;
+  --muted: #97a0c3;
+  --radius: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.chat-shell {
+  position: absolute;
+  right: 28px;
+  bottom: 28px;
+  width: 360px;
+  height: 620px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  color: var(--text);
+  backdrop-filter: blur(12px);
+}
+
+.chat-head {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--primary);
+}
+
+.chat-body {
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
+

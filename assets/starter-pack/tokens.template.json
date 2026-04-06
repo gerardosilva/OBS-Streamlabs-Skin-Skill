@@ -1,0 +1,35 @@
+{
+  "project": "replace-with-project-slug",
+  "colors": {
+    "bg": "#0B1020",
+    "surface": "#141A2F",
+    "primary": "#5CE1E6",
+    "accent": "#FF6B6B",
+    "text": "#F5F7FF",
+    "muted": "#97A0C3"
+  },
+  "fontStacks": {
+    "display": "\"Sora\", \"Avenir Next\", sans-serif",
+    "body": "\"Inter\", \"Segoe UI\", sans-serif",
+    "mono": "\"JetBrains Mono\", monospace"
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 40
+  },
+  "radius": {
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "pill": 999
+  },
+  "motion": {
+    "fast": "160ms",
+    "base": "280ms",
+    "slow": "520ms",
+    "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+  }
+}

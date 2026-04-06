@@ -1,0 +1,9 @@
+interface:
+  display_name: "Stream Skin Forge"
+  short_description: "Create OBS and Streamlabs skin systems"
+  brand_color: "#FF5A36"
+  default_prompt: "Use $stream-skin-forge to design an OBS and Streamlabs skin pack for my channel."
+
+policy:
+  allow_implicit_invocation: true
+
